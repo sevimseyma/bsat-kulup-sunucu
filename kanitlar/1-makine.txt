@@ -1,0 +1,8 @@
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2,9Gi       9,3Gi       934Mi       3,0Gi        11Gi
+Swap:          2,0Gi          0B       2,0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p5  137G   34G   97G  26% /
+22
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+wlp0s20f3        UP             10.7.87.29/22 fe80::b6ff:841f:de64:9617/64 
