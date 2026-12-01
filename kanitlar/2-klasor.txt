@@ -1,0 +1,2 @@
+drwxrwxr-x 2 seymau kulup 4096 Ara  1 17:05 /srv/kulup
+kulup:x:1001:seymau
