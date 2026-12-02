@@ -1,0 +1,2 @@
+*/5 * * * * /home/seymau/kulup-sunucu/duyuru.sh
+-rwxrwxr-x 1 seymau seymau 542 Ara  2 10:20 duyuru.sh
