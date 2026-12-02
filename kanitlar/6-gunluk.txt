@@ -1,0 +1,8 @@
+Ara 02 10:14:02 seymau-IdeaPad-Pro-5-16IMH9 systemd[1]: Stopping A high performance web server and a reverse proxy server...
+Ara 02 10:14:02 seymau-IdeaPad-Pro-5-16IMH9 systemd[1]: nginx.service: Deactivated successfully.
+Ara 02 10:14:02 seymau-IdeaPad-Pro-5-16IMH9 systemd[1]: Stopped A high performance web server and a reverse proxy server.
+Ara 02 10:14:02 seymau-IdeaPad-Pro-5-16IMH9 systemd[1]: Starting A high performance web server and a reverse proxy server...
+Ara 02 10:14:02 seymau-IdeaPad-Pro-5-16IMH9 systemd[1]: Started A high performance web server and a reverse proxy server.
+127.0.0.1 - - [02/Dec/2026:10:31:49 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/7.81.0"
+127.0.0.1 - - [02/Dec/2026:10:32:51 +0300] "GET / HTTP/1.1" 200 309 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:130.0) Gecko/20100101 Firefox/130.0"
+127.0.0.1 - - [02/Dec/2026:10:32:51 +0300] "GET /favicon.ico HTTP/1.1" 404 134 "http://localhost:8064/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:130.0) Gecko/20100101 Firefox/130.0"
